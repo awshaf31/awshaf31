@@ -16,9 +16,9 @@ Junior Software Engineer
 
 
 
-
-[![Awshaf's GitHub stats](https://github-readme-stats.vercel.app/api?username=awshaf31)](https://github.com/awshaf31/github-readme-stats)
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=awshaf31&show_icons=true&locale=en&layout=compact" alt="awshaf31" /></p>
+[![Awshaf's GitHub stats](https://github-readme-stats.vercel.app/api?username=awshaf31)](https://github.com/awshaf31/github-readme-stats)
+
 
 
 [![Awshaf's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=awshaf31&bg_color=000000&color=ffffff&line=7eff38&point=ffffff&area=true&hide_border=true)](https://github.com/awshaf31/github-readme-activity-graph)
